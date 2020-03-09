@@ -15,7 +15,7 @@ Title: Barbot
  * Channel Name: #gardening-idea-barbot
  * Description: Build a bot that reminds you at opportune times to consider drinking a mocktail or adult beverage.
 
-_No numbering necessary! To add yours, just start a new line for the title and use * for the Channel Name and Description._
+_No numbering necessary! To add yours below, just start a new line for the title and use * for the Channel Name and Description._
 ***
 
 ## Project Idea Hackpad
