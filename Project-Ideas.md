@@ -7,7 +7,7 @@ __If you see an idea here that interests you, visit its Slack channel to engage.
 
 ***
 
-**Each project idea *must* have a title, channel name, and description.** 
+Each project idea *must* have a **title, channel name, and description.** 
 
 Your channel name should be `#gardening-idea-<_nameStringThatWorksAsARepositoryNameToo_>`
 
