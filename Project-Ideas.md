@@ -1,4 +1,4 @@
-# Project Idea Space
+# Project Idea Wiki
 
 ### Share your project ideas here! 
 All hackathon participants will check this document to find out what project ideas are on the table. Present yours here, even if it isn't fully formed. 
@@ -26,4 +26,4 @@ Title: Foobot
 _No numbering necessary! To add yours below, just start a new line for the title and use * for the Channel Name and Description._
 ***
 
-## Project Idea Hackpad
+## Your Project Ideas Below
