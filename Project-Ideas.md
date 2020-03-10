@@ -7,7 +7,13 @@ __If you see an idea here that interests you, visit its Slack channel to engage.
 
 ***
 
-**Each project idea *must* have a title, channel name, and description.** When you have volunteered yourself or identified a team lead, add the team lead's github handle. For example:
+**Each project idea *must* have a title, channel name, and description.** 
+
+Your channel name should be `#gardening-idea-<_nameStringThatWorksAsARepositoryNameToo_>`
+
+When you have volunteered yourself or identified a team lead, add the team lead's github handle. 
+
+For example:
 
 Title: Barbot
  * Channel Name: #gardening-idea-barbot
