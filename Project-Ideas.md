@@ -23,6 +23,7 @@ Title: Barbot
 Title: Foobot
  * Channel Name: #gardening-idea-foobot
  * Description: Build a bot that blasts Oscar the Grouch GIFs to multiple Slack channels each time a pipeline stage completes (please don't build this)
+
 _No numbering necessary! To add yours below, just start a new line for the title and use * for the Channel Name and Description._
 ***
 
