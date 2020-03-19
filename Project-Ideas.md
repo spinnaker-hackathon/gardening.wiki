@@ -28,3 +28,10 @@ _No numbering necessary! To add yours below, just start a new line for the title
 ***
 
 ## Your Project Ideas Below
+Title: Istio Spinnaker Integration
+
+Channel Name: #gardening-idea-istio
+Description: Wondering how many folks out there use Istio and how we are all managing delivery of various configurations (especially in large orgs). Wondering if we can come together to somehow visualize (or lean into existing tools) Istio infrastructure in Spinnaker. There has been some talk of this in the past, but curious how others are managing this!
+
+Channel Name: #gardening-idea-costanalysis
+Description: Today, there are many free (and paid) offerings to generate cost analysis of various cloud providers. An idea would be somehow aggregating cost metrics, data, etc per application. Some ideas would be common tags, or somehow a way to estimate the price. AWS has AWS Cost Explorer and GCP has a Cost Explorer of its own. Challenges are how to integrate tags and such to query effectively! Open to ideas around this too.
