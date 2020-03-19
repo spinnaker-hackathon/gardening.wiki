@@ -28,7 +28,7 @@ _No numbering necessary! To add yours below, just start a new line for the title
 ***
 
 ## Your Project Ideas Below
-Title: Istio Spinnaker Integration
+Title: Spinnaker Istio Integration
 
  * Channel Name: #gardening-idea-istio
  * Description: Wondering how many folks out there use Istio and how we are all managing delivery of various configurations (especially in large orgs). Wondering if we can come together to somehow visualize (or lean into existing tools) Istio infrastructure in Spinnaker. There has been some talk of this in the past, but curious how others are managing this!
