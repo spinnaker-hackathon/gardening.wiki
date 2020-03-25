@@ -1,6 +1,6 @@
 # Project Idea Wiki
 
-### Share your project ideas here! 
+### Click Edit to share your project ideas! 
 All hackathon participants will check this document to find out what project ideas are on the table. Present yours here, even if it isn't fully formed. 
 
 __If you see an idea here that interests you, visit its Slack channel to engage.__
@@ -36,3 +36,7 @@ Title: Spinnaker Istio Integration
 Title: Spinnaker App/Project Cost Analysis
  * Channel Name: #gardening-idea-costanalysis
  * Description: Today, there are many free (and paid) offerings to generate cost analysis of various cloud providers. An idea would be somehow aggregating cost metrics, data, etc per application. Some ideas would be common tags, or somehow a way to estimate the price. AWS has AWS Cost Explorer and GCP has a Cost Explorer of its own. Challenges are how to integrate tags and such to query effectively! Open to ideas around this too.
+
+Title: Spinnaker CX Pages on Spinnaker.io
+  * Channel Name: #gardening-idea-cx
+  * Description: Spinnaker.io needs a clearer path for new developers to follow when contributing to Spinnaker services. Existing resources for development environment setup and contribution guidelines should be reviewed and updated. We should create new content providing clear paths for dev using local environments and Kubernetes or VMs to test and validate. A detailed proposal for CX content organization is needed for the upcoming Spinnaker.io site refresh. 
