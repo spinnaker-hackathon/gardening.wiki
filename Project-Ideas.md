@@ -40,3 +40,9 @@ Title: Spinnaker App/Project Cost Analysis
 Title: Spinnaker CX Pages on Spinnaker.io
   * Channel Name: #gardening-idea-cx
   * Description: Spinnaker.io needs a clearer path for new developers to follow when contributing to Spinnaker services. Existing resources for development environment setup and contribution guidelines should be reviewed and updated. We should create new content providing clear paths for dev using local environments and Kubernetes or VMs to test and validate. A detailed proposal for CX content organization is needed for the upcoming Spinnaker.io site refresh. 
+
+Title: Spinnaker Monitoring Doc
+  * Channel Name: #gardening-idea-monitoring-doc
+  * Description: Many orgs have monitoring set up for their Spinnaker instance(s) and may have dashboards that they use to monitor health and performance. Documenting these implementations would be very helpful.
+
+Title: Managed Delivery
