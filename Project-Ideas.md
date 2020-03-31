@@ -49,3 +49,7 @@ Title: Spinnaker Monitoring Doc
 Title: RDS Snapshotter Plugin
  * Channel Name: #gardening-idea-rds-snapshotter
  * Description: Build a plugin to kick off and optionally wait for an RDS snapshot to occur in a native pipeline stage.
+
+Title: Document Halyard Config Fields
+ * Channel Name: #gardening-idea-hal-config
+ * Description: Create documentation on halyard config fields and add to Spinnaker.io. The Kleat project needs this, as well as the Kubernetes Operator.
