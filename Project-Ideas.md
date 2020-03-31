@@ -45,7 +45,6 @@ Title: Spinnaker Monitoring Doc
   * Channel Name: #gardening-idea-monitoring-doc
   * Description: Many orgs have monitoring set up for their Spinnaker instance(s) and may have dashboards that they use to monitor health and performance. Documenting these implementations would be very helpful.
 
-Title: Managed Delivery
 
 Title: RDS Snapshotter Plugin
  * Channel Name: #gardening-idea-rds-snapshotter
