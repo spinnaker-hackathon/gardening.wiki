@@ -57,12 +57,12 @@ Title: Document Halyard Config Fields
 Title: UX Improvements
  * Channel Name: #gardening-idea-ux-improvements
  * Description: Let's make Spinnaker easier to use, as well as more helpful!
- ** Landing page 
- *** better call to action for creating new/first applications and projects
- *** improved layout and information display for applications and projects lists
- *** minor UI cleanup and tweaks
- ** Applications page
- *** new & improved application information summary page
- *** minor UI cleanup and tweaks
+ - Landing page 
+ + better call to action for creating new/first applications and projects
+ + improved layout and information display for applications and projects lists
+ + minor UI cleanup and tweaks
+ - Applications page
+ + new & improved application information summary page
+ + minor UI cleanup and tweaks
 
  * Team Lead: TBD, with help UX help from @noahi
