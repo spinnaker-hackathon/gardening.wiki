@@ -66,3 +66,7 @@ Title: UX Improvements
          + minor UI cleanup and tweaks
 
  * Team Lead: TBD, with help UX help from @noahi
+
+Title: Sorting all the things! And by things, we mean docs
+  * Channel Name: [sig-documentation](https://spinnakerteam.slack.com/archives/CMPS49682)
+  * Description: Make the Spinnaker documentation easier to use. Participate in our card sorting exercise asynchronously. Start [here](https://www.provenbyusers.com/cs.php?c=26cc8242), and stop by the Slack channel if you have questions or want to chat!
