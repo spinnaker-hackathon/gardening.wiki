@@ -28,6 +28,11 @@ _No numbering necessary! To add yours below, just start a new line for the title
 ***
 
 ## Your Project Ideas Below
+Title: Pulumi Plugin
+ * Channel Name: #gardening-idea-pulumi
+ * Description: Spinnaker is a great tool, but it could be even better with the addition of a Pulumi plugin.  This would allow users to author resources using infrastructure as code in modern programming languages like javascript, Typescript, python, C# and Go.
+ * Team Lead (interim): @danfhernandez
+
 Title: Spinnaker Istio Integration
 
  * Channel Name: #gardening-idea-istio
