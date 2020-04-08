@@ -83,3 +83,7 @@ Title: Simplifying and categorizing the [CodeLabs](https://www.spinnaker.io/guid
 
 
 https://www.spinnaker.io/guides/tutorials/codelabs/
+
+Title: Update Project Dependency/Library Versions
+  * Channel Name: #gardening-idea-dependency-version-updates
+  * Description: Is there low-hanging fruit around updating versions of open source libraries and other dependencies that Spinnaker relies on? Updating these could have a big security benefit.
