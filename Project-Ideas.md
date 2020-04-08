@@ -76,3 +76,10 @@ Title: Sorting all the things! And by things, we mean docs
   * Channel Name: [sig-documentation](https://spinnakerteam.slack.com/archives/CMPS49682)
   * Description: Make the Spinnaker documentation easier to use. Participate in our card sorting exercise asynchronously. Start [here](https://www.provenbyusers.com/cs.php?c=26cc8242), and stop by the Slack channel if you have questions or want to chat!
   * Team Lead: Documentation SIG
+
+Title: Simplifying and categorizing the [CodeLabs](https://www.spinnaker.io/guides/tutorials/codelabs/) section. Docs improvement.
+  * Channel Name: [sig-documentation](https://spinnakerteam.slack.com/archives/CMPS49682)
+  * Description: Organize the table of contents based on Kubernetes provider. Categorize the left column based on cloud provider. For example Tutorials: Azure AKS, AWS EKS, Google GKE, Oracle OKS. Run through one of the tutorials after being categorized to make sure they work in april 2020.
+
+
+https://www.spinnaker.io/guides/tutorials/codelabs/
