@@ -78,7 +78,7 @@ Title: Sorting all the things! And by things, we mean docs
   * Team Lead: Documentation SIG
 
 Title: Simplifying and categorizing the [CodeLabs](https://www.spinnaker.io/guides/tutorials/codelabs/) section. Docs improvement.
-  * Channel Name: [sig-documentation](https://spinnakerteam.slack.com/archives/CMPS49682)
+  * Channel Name: [sig-documentation](https://spinnakerteam.slack.com/archives/CMPS49682) [#gardening-idea-improvecodelabspage](https://join.slack.com/share/I011CCCF5D0/XjCjQTOJtOdc4tiB6CKqOiP4/zt-dcpvr982-283r7minLMJEXXmv_QjWSg)
   * Description: Organize the table of contents based on Kubernetes provider. Categorize the left column based on cloud provider. For example Tutorials: Azure AKS, AWS EKS, Google GKE, Oracle OKS. Run through one of the tutorials after being categorized to make sure they work in april 2020.
 
 
