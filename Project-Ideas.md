@@ -87,3 +87,7 @@ https://www.spinnaker.io/guides/tutorials/codelabs/
 Title: Update Project Dependency/Library Versions
   * Channel Name: #gardening-idea-dependency-version-updates
   * Description: Is there low-hanging fruit around updating versions of open source libraries and other dependencies that Spinnaker relies on? Updating these could have a big security benefit.
+
+Title: Live Contributions Dashboard to Gamify OSS Contributions
+  * Channel Name: #gardening-contrib-dashboard
+  * Description: Devstats is great, but it lacks some functionality around real-time data and is not optimized for individual gamification. Can we build a dashboard that we can use to gamify and recognize Spinnaker contributions, that could be shared with other CDF or CNCF projects? GraphQL API queries to GitHub should provide the data we need. Would be good to recognize small contributions like comments and PR reviews as well as PRs etc. 
